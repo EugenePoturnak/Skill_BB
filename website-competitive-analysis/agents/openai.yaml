@@ -1,0 +1,4 @@
+interface:
+  display_name: "Анализ сайтов"
+  short_description: "Отчеты по сайтам и конкурентам"
+  default_prompt: "Use $website-competitive-analysis to analyze this website and create a clear report."
